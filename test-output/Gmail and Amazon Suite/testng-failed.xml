@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Gmail and Amazon Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Gmail and Amazon integration(failed)">
+    <classes>
+      <class name="packagename.ProjectName.TestCase1">
+        <methods>
+          <include name="clickgmail"/>
+          <include name="quit"/>
+          <include name="launch"/>
+        </methods>
+      </class> <!-- packagename.ProjectName.TestCase1 -->
+      <class name="packagename.ProjectName.FirstProgramTN">
+        <methods>
+          <include name="testcase1"/>
+        </methods>
+      </class> <!-- packagename.ProjectName.FirstProgramTN -->
+    </classes>
+  </test> <!-- Gmail and Amazon integration(failed) -->
+</suite> <!-- Failed suite [Gmail and Amazon Suite] -->

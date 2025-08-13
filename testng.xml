@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Gmail and Amazon Suite">
+  <test thread-count="5" name="Gmail and Amazon integration">
+    <classes>
+      <class name="packagename.ProjectName.One"/>
+      <class name="packagename.ProjectName.Three"/>
+      <class name="packagename.ProjectName.TestCase1"/>
+      <class name="packagename.ProjectName.Two"/>
+      <class name="packagename.ProjectName.FirstProgramTN"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
